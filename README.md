@@ -1,10 +1,13 @@
 <div align="center">
 
-# ⚡ ✧･ﾟ: *✧･ﾟ:* Singamsetti Neelima *:･ﾟ✧*:･ﾟ✧ ⚡
+<!-- Real Anime Tech Girl Header Artwork -->
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" height="250" style="object-fit: cover; border-radius: 12px;" alt="Anime Coding Setup" />
+
+# Hi, I'm Singamsetti Neelima 👋
 
 ### **Aspiring Design Verification & RTL Design Engineer | VLSI Design & Technology**
 
-*“Where every `0` and `1` tells a story, and every circuit brings technology one step closer to the future.”* ⋆｡°✩
+*“Where every `0` and `1` tells a story, and every circuit brings technology one step closer to the future.”*
 
 <p>
   <a href="mailto:neelima.singamsetti2005@gmail.com">
@@ -22,18 +25,31 @@
 
 ---
 
-### ✨ About Me `(｡•̀ᴗ-)✧`
+### ⚡ About Me
 
-I am a final-year **B.Tech** student specializing in **Electronics Engineering (VLSI Design & Technology)** at **SRK Institute of Technology**, passionate about **Digital Logic Design**, **RTL Development**, and **Functional Verification**.
-
-- 🔌 **Current Focus:** Building RTL modules & self-checking testbenches in **Verilog HDL** & **SystemVerilog**
-- ⚡ **Core Domains:** Digital Systems, FPGA Prototyping, FSM Architectures, and ASIC Design Flow
-- 📍 **Location:** Tenali, Andhra Pradesh, India
-- 🎯 **Career Goal:** Contributing to silicon innovation as a **Design Verification Engineer**
+<table>
+  <tr>
+    <td width="62%">
+      <p>
+        I am a final-year <b>B.Tech</b> student specializing in <b>Electronics Engineering (VLSI Design & Technology)</b> at <b>SRK Institute of Technology</b>, passionate about <b>Digital Logic Design</b>, <b>RTL Development</b>, and <b>Functional Verification</b>.
+      </p>
+      <ul>
+        <li>🔌 <b>Current Focus:</b> Building RTL modules & self-checking testbenches in <b>Verilog HDL</b> & <b>SystemVerilog</b></li>
+        <li>⚡ <b>Core Domains:</b> Digital Systems, FPGA Prototyping, FSM Architectures, and ASIC Design Flow</li>
+        <li>📍 <b>Location:</b> Tenali, Andhra Pradesh, India</li>
+        <li>🎯 <b>Career Goal:</b> Contributing to silicon innovation as a <b>Design Verification Engineer</b></li>
+      </ul>
+    </td>
+    <td width="38%" align="center">
+      <!-- Clean Anime Tech Illustration -->
+      <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="250" alt="Anime Tech Coding" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🎓 Education `⋆.˚ ᡣ𐭩 .𖥔˚`
+### 🎓 Education
 
 > **B.Tech – Electronics Engineering (VLSI Design & Technology)**  
 > **SRK Institute of Technology** *(Affiliated to JNTUK)*  
@@ -41,7 +57,7 @@ I am a final-year **B.Tech** student specializing in **Electronics Engineering (
 
 ---
 
-### 🛠️ Technical Stack `⚙️⚡`
+### 🛠️ Technical Stack
 
 | Category | Technologies & Tools |
 | :--- | :--- |
@@ -52,7 +68,7 @@ I am a final-year **B.Tech** student specializing in **Electronics Engineering (
 
 ---
 
-### 🚀 Featured VLSI & Software Projects `✦•┈๑⋅⋯ ⋯⋅๑┈•✦`
+### 🚀 Featured VLSI & Software Projects
 
 #### 1. 🔌 **32-Bit ALU & 64-Bit Parameterized Register**
 * **Focus:** RTL Design & Functional Verification | **Tools:** `Verilog HDL`, `Xilinx Vivado`, `QuestaSim`
@@ -81,14 +97,14 @@ I am a final-year **B.Tech** student specializing in **Electronics Engineering (
 
 ---
 
-### 💼 Training & Internships `⚡✦`
+### 💼 Training & Internships
 
 * **VLSI Essential Summer Internship** *(May 2026 – July 2026)* — Hands-on training in CMOS fundamentals, digital logic design, Verilog HDL coding, waveform debugging, FSM architectures, FPGA design flow, and RTL-to-GDSII concepts.
 * **Domain Training Programs** — Completed specialized training in VLSI Design at **YoungMinds Technology Solutions**, Functional Verification at **KT Semicon**, and Semiconductor Manufacturing at **Ethical Edufabrica**.
 
 ---
 
-### 📜 Certifications `🏆`
+### 🏆 Certifications
 
 * **Digital Design with Verilog** — *NPTEL*
 * **VLSI Design Flow: RTL to GDS** — *NPTEL*
@@ -96,5 +112,7 @@ I am a final-year **B.Tech** student specializing in **Electronics Engineering (
 ---
 
 <div align="center">
-  <sub>⚡ ⋆｡°✩ Crafted with passion for Silicon & Digital Logic • Singamsetti Neelima ✩°｡⋆ ⚡</sub>
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400" alt="Anime Tech Divider" />
+  <br/>
+  <sub>Crafted with passion for Silicon & Digital Logic • Singamsetti Neelima</sub>
 </div>
