@@ -2,8 +2,13 @@
 
 <div align="center">
 
-<!-- Updated Anime Cyber Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:6b21a8,100:db2777&height=200&section=header&text=Hi,%20I'm%20Singamsetti%20Neelima%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Aspiring%20Design%20Verification%20Engineer%20|%20VLSI%20Student&descAlignY=65&descSize=17" width="100%" />
+<!-- Anime Tech Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi,%20I'm%20Singamsetti%20Neelima%20👋&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Aspiring%20Design%20Verification%20Engineer%20|%20VLSI%20Student&descAlignY=58&descSize=18" width="100%" />
+
+<!-- Typing SVG Subtitle -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Passionate+about+Digital+Design+%26+RTL+Development;Where+every+0+and+1+tells+a+story+⚡;Building+reliable+silicon+systems+one+gate+at+a+time!" alt="Typing SVG" />
+</a>
 
 </div>
 
@@ -72,7 +77,7 @@
 
 ---
 
-<!-- Updated Anime Footer -->
+<!-- Anime Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:db2777,50:6b21a8,100:1a1b27&height=80&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 </div>
