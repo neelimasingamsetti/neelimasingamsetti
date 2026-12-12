@@ -38,7 +38,7 @@
       <ul>
         <li>🔭 <b>Current Focus:</b> Building RTL modules & self-checking testbenches in <b>Verilog HDL</b> & <b>SystemVerilog</b></li>
         <li>⚡ <b>Core Domains:</b> Digital Systems, FPGA Prototyping, FSM Architectures, and ASIC Flow</li>
-        <li>📍 <b>Location:</b> Tenali, Andhra Pradesh, India</li>
+        <li>📍 <b>Location:</b> Andhra Pradesh, India</li>
         <li>🎯 <b>Career Goal:</b> Contributing to silicon innovation as a <b>Design Verification Engineer</b></li>
       </ul>
     </td>
