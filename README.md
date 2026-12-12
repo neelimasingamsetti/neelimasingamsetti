@@ -1,97 +1,73 @@
-<!-- Professional Anime-Inspired GitHub Profile README for Singamsetti Neelima -->
+# Hi, I'm Singamsetti Neelima 👋
 
-<div align="center">
+**Aspiring Design Verification & RTL Design Engineer | B.Tech in Electronics Engineering (VLSI Design & Technology)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:4f46e5&height=210&section=header&text=Hi,%20I'm%20Singamsetti%20Neelima&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Design%20Verification%20Engineer%20%7C%20VLSI%20Design%20%26%20Technology&descAlignY=58&descSize=16" width="100%" />
+Final-year B.Tech student at **SRK Institute of Technology** with a strong foundation in digital logic design, RTL coding, and functional verification. Experienced in designing parameterized hardware modules, finite state machines, and structured testbenches using Verilog HDL and SystemVerilog.
 
-<p align="center">
-  <a href="mailto:neelima.singamsetti2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-neelima.singamsetti2005%40gmail.com-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/neelimasingamsetti">
-    <img src="https://img.shields.io/badge/GitHub-neelimasingamsetti-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/singamsetti-neelima">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-</div>
+📫 **Contact:** [neelima.singamsetti2005@gmail.com](mailto:neelima.singamsetti2005@gmail.com) | 🔗 **LinkedIn:** [Singamsetti Neelima](https://www.linkedin.com/in/singamsetti-neelima) | 📍 **Location:** Tenali, Andhra Pradesh, India
 
 ---
 
-### ✨ About Me
+### 🔧 Technical Stack
 
-I am a final-year **B.Tech** student specializing in **Electronics Engineering (VLSI Design & Technology)** at **SRK Institute of Technology**, with a strong focus on **Digital Logic Design**, **RTL Development**, and **Functional Verification**.
-
-* 🔭 **Current Focus:** Developing RTL modules and self-checking testbenches in **Verilog HDL** and **SystemVerilog**
-* 💻 **Core Interests:** Digital System Design, FPGA Prototyping, ASIC Design Flow, and Design Verification
-* 📍 **Location:** Tenali, Andhra Pradesh, India
-* 💡 **Philosophy:** *"Every 0 and 1 tells a story, and every circuit brings technology one step closer to the future."*
-
----
-
-### 🎓 Education
-
-* **B.Tech – Electronics Engineering (VLSI Design & Technology)**  
-  **SRK Institute of Technology** (JNTUK) | *Expected 2027*  
-  **CGPA:** `7.98`
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Hardware Description & Verification** | Verilog HDL, VHDL, SystemVerilog (OOP, Interfaces, Mailboxes) |
+| **Programming & Scripting** | C Programming, Python |
+| **EDA & Simulation Tools** | Xilinx Vivado, QuestaSim, EDA Playground, Cadence Virtuoso |
+| **Core Domains** | Digital Logic Design, RTL Design, Functional Verification, FSM Design, CMOS Fundamentals, ASIC Flow |
 
 ---
 
-### 🛠️ Technical Skills
+### 🚀 VLSI & Hardware Design Projects
 
-#### 🔌 Hardware Description & Verification Languages
-![Verilog HDL](https://img.shields.io/badge/Verilog_HDL-1e293b?style=for-the-badge&logo=probot&logoColor=38bdf8)
-![VHDL](https://img.shields.io/badge/VHDL-1e293b?style=for-the-badge&logo=microchip&logoColor=a78bfa)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1e293b?style=for-the-badge&logo=semanticweb&logoColor=f472b6)
+#### 1. **32-Bit ALU & 64-Bit Parameterized Register**
+* **Focus:** RTL Design & Functional Verification
+* **Tools:** Verilog HDL, Xilinx Vivado, QuestaSim
+* Designed a 32-bit Arithmetic Logic Unit supporting arithmetic and logical operations alongside a parameterized 64-bit register module.
+* Built a structured verification testbench covering edge cases, corner conditions, and status flags to validate functional accuracy through waveform analysis.
 
-#### 💻 Programming Languages
-![C Programming](https://img.shields.io/badge/C_Programming-1e293b?style=for-the-badge&logo=c&logoColor=60a5fa)
-![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=facc15)
+#### 2. **UART Communication Protocol (Transmitter & Baud-Rate Generator)**
+* **Focus:** Serial Communication & Protocol Design
+* **Tools:** Verilog HDL, Xilinx Vivado
+* Architected a configurable baud-rate generator and FSM-based UART transmitter supporting start, data, and stop bit framing.
+* Verified bit-level timing synchronization and state transitions across multiple baud rates.
 
-#### ⚙️ EDA & Simulation Tools
-![Xilinx Vivado](https://img.shields.io/badge/Xilinx_Vivado-1e293b?style=for-the-badge&logo=xilinx&logoColor=f87171)
-![QuestaSim](https://img.shields.io/badge/QuestaSim-1e293b?style=for-the-badge&logo=siemens&logoColor=2dd4bf)
-![EDA Playground](https://img.shields.io/badge/EDA_Playground-1e293b?style=for-the-badge&logo=codepen&logoColor=fb923c)
-![Cadence Virtuoso](https://img.shields.io/badge/Cadence_Virtuoso-1e293b?style=for-the-badge&logo=circuitverse&logoColor=c084fc)
+#### 3. **FSM-Based Electronic Voting Machine (EVM) Controller**
+* **Focus:** Sequential Logic & Control Path Design
+* **Tools:** Verilog HDL, QuestaSim, Xilinx Vivado
+* Designed a multi-state finite state machine supporting candidate vote tallying, NOTA, invalid vote detection, and visual/audio status indicators (LEDs and buzzer).
 
----
+#### 4. **FSM Traffic Light Controller with Pedestrian Crossing**
+* **Focus:** State Machine Architecture
+* **Tools:** Verilog HDL, EDA Playground
+* Implemented a deterministic state controller managing primary/secondary road signals with integrated pedestrian crossing interrupt logic.
 
-### 🚀 Featured VLSI & Coding Projects
-
-| Project | Description | Tools & Languages |
-| :--- | :--- | :--- |
-| **32-Bit ALU & 64-Bit Parameterized Register** | Designed and verified arithmetic/logic operations and parameterized register blocks with comprehensive testbench coverage. | `Verilog HDL`, `Xilinx Vivado`, `QuestaSim` |
-| **UART Communication Protocol** | Implemented UART transmitter FSM and baud-rate generator with bit-level timing verification. | `Verilog HDL`, `Vivado` |
-| **FSM-Based Electronic Voting Machine (EVM)** | Built a finite state machine controller supporting candidate vote counting, NOTA, invalid vote detection, and status indicators. | `Verilog HDL`, `QuestaSim` |
-| **FSM Traffic Light Controller** | Designed a multi-state traffic signal controller incorporating pedestrian crossing logic. | `Verilog HDL`, `EDA Playground` |
-| **C Problem Solving & Python Mini-Projects** | Daily algorithmic problem solving in C alongside Python utility projects (Student Marks Analyzer, ATM Banking System). | `C`, `Python` |
+#### 5. **C Problem Solving & Python Utilities**
+* **Focus:** Algorithmic Logic & Automation
+* **Tools:** C, Python
+* Maintained structured problem-solving repositories in C and developed modular Python applications including a Student Marks Analyzer and an ATM Banking System.
 
 ---
 
 ### 💼 Training & Internships
 
-* **VLSI Essential Summer Internship** *(May 2026 – July 2026)* — Hands-on training in CMOS technology, digital logic, Verilog HDL, FSM design, FPGA architecture, and RTL-to-GDSII flow.
-* **VLSI & Verification Internships** — Completed focused training programs with **YoungMinds Technology Solutions**, **KT Semicon** (Verification), and **Ethical Edufabrica** (Semiconductor & Manufacturing).
+* **VLSI Essential Summer Internship** *(May 2026 – July 2026)*  
+  Hands-on training covering CMOS fundamentals, combinational/sequential logic design, Verilog HDL coding, waveform debugging, FSM architectures, FPGA design flow, and ASIC RTL-to-GDSII concepts.
+* **Domain Training Programs**  
+  Completed specialized training in VLSI Design at **YoungMinds Technology Solutions**, Functional Verification at **KT Semicon**, and Semiconductor Manufacturing at **Ethical Edufabrica**.
 
 ---
 
-### 📊 GitHub Analytics
+### 🎓 Education & Certifications
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=neelimasingamsetti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelimasingamsetti&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=neelimasingamsetti&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+* **B.Tech – Electronics Engineering (VLSI Design & Technology)**  
+  *SRK Institute of Technology (JNTUK)* | Expected Graduation: 2027 | **CGPA:** `7.98`
+* **NPTEL Certifications:**
+  * *Digital Design with Verilog*
+  * *VLSI Design Flow: RTL to GDS*
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:312e81,100:1e1b4b&height=100&section=footer" width="100%" />
-</div>
+### 📌 Pinned Repositories Checklist
+> *Tip for recruiters visiting your profile:* Pin your top 4–6 repositories (`32-bit-ALU`, `UART-Protocol`, `FSM-EVM-Controller`, `C-Problem-Solving`) right below this README so visitors can directly inspect your RTL code and testbenches.
