@@ -1,90 +1,82 @@
 
 <div align="center">
 
-# ✨ NEELIMA SINGAMSETTI ✨
+# ⚡ NEELIMA SINGAMSETTI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Student;Aspiring+Design+Verification+Engineer;VLSI+%7C+Verilog+%7C+SystemVerilog;Turning+Ideas+Into+Digital+Designs" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Student;Aspiring+Design+Verification+Engineer;VLSI+%7C+RTL+%7C+Verilog+HDL;Building+Digital+Logic+%26+Innovation" />
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090979,50:00D4FF,100:8A2BE2&height=3&section=header"/>
 
-### 🌌 Welcome to My Digital World!
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/neelimasingamsetti)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/singamsetti-neelima-b43b9a3a6/)
+### `Design | Verify | Innovate`
 
 </div>
 
 ---
 
-## 🌸 ABOUT ME
+## 👩‍💻 ABOUT ME
 
-```yaml
-Name: Neelima Singamsetti
-Education: B.Tech (2023–2027)
-Branch: Electronics Engineering (VLSI Design and Technology)
-Career Goal: Design Verification Engineer
-Interests:
-  - VLSI Design
-  - Digital Electronics
-  - RTL Verification
-  - FPGA-Based Design
-Currently Learning:
-  - Verilog HDL
-  - SystemVerilog
-  - Digital Design
-```
+- 🎓 B.Tech Final Year Student (2023–2027)
+- ⚡ Electronics Engineering (VLSI Design and Technology)
+- 🔬 Interested in VLSI Design and Verification
+- 💻 Learning Verilog HDL and SystemVerilog
+- 🚀 Exploring Digital Design and FPGA-based projects
+- 🎯 Aspiring Design Verification Engineer
 
 ---
 
-## ⚡ TECHNICAL SKILLS
+## ⚙️ TECHNICAL SKILLS
 
-<p align="center">
-<img src="https://img.shields.io/badge/Verilog-00BFFF?style=for-the-badge&logoColor=white"/>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,python,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Verilog%20HDL-00D4FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SystemVerilog-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VHDL-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
-</p>
+<img src="https://img.shields.io/badge/VHDL-6C63FF?style=for-the-badge"/>
 
-<p align="center">
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Xilinx%20Vivado-FF6600?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/QuestaSim-512BD4?style=for-the-badge"/>
-</p>
+
+</div>
 
 ---
 
-## 💻 MY PROJECTS
+## 🔬 FEATURED PROJECTS
 
-### 🔹 32-Bit ALU Design
+### 01. 32-Bit ALU Design
 - Implemented 7 arithmetic and logical operations.
 - Carry and Zero flag functionality.
-- Simulated using Vivado and QuestaSim.
+- Simulation using Vivado and QuestaSim.
 
-### 🔹 64-Bit Parameterized Register
+### 02. 64-Bit Parameterized Register
 - Designed using Verilog HDL.
-- Asynchronous reset and enable control.
+- Asynchronous reset, enable and hold functionality.
 - Verified 9 functional scenarios.
 
-### 🔹 FSM-Based Electronic Voting Machine
+### 03. FSM-Based Electronic Voting Machine
 - Designed using Finite State Machine.
-- Candidate voting and NOTA functionality.
+- Candidate selection and NOTA functionality.
 - Invalid vote detection.
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=neelimasingamsetti&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=neelimasingamsetti&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelimasingamsetti&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelimasingamsetti&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF"/>
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+## 🐍 CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -98,12 +90,18 @@ Currently Learning:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/neelimasingamsetti)
+<a href="https://github.com/neelimasingamsetti">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/singamsetti-neelima-b43b9a3a6/)
+<a href="https://www.linkedin.com/in/singamsetti-neelima-b43b9a3a6/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-### ✨ "Dream • Design • Verify • Innovate"
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=neelimasingamsetti&color=blueviolet&style=for-the-badge"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer"/>
+
+### ✨ Turning Logic Into Innovation
 
 </div>
