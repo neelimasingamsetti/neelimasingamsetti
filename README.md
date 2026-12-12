@@ -1,109 +1,83 @@
-# Hi, I'm Singamsetti Neelima 👋
+<!-- Anime-Themed GitHub Profile README for Singamsetti Neelima -->
 
-### Aspiring Design Verification Engineer | Electronics Engineering (VLSI Design & Technology)Student
+<div align="center">
 
-I am a final-year B.Tech student specializing in Electronics Engineering (VLSI Design & Technology) with a strong interest in Digital Design, RTL Development, and Functional Verification.
+<!-- Anime Tech Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi,%20I'm%20Singamsetti%20Neelima%20👋&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Aspiring%20Design%20Verification%20Engineer%20|%20VLSI%20Student&descAlignY=58&descSize=18" width="100%" />
 
-I am passionate about building reliable digital systems and continuously expanding my knowledge in Verilog, SystemVerilog, and industry-standard verification methodologies. My goal is to contribute to the semiconductor industry as a Design Verification Engineer.
+<!-- Typing SVG Subtitle -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Passionate+about+Digital+Design+%26+RTL+Development;Where+every+0+and+1+tells+a+story+⚡;Building+reliable+silicon+systems+one+gate+at+a+time!" alt="Typing SVG" />
+</a>
 
----
-
-## 🎓 Education
-
-**B.Tech – Electronics Engineering (VLSI Design & Technology)**  
-SRK Institute of Technology  
-CGPA: 7.98
+</div>
 
 ---
 
-## 💻 Technical Skills
+### ✨ About Me
 
-### Hardware Description Languages
-- Verilog HDL
-- VHDL
-- basic SystemVerilog 
-
-### Digital Design
-- Combinational Circuits
-- Sequential Circuits
-- Multiplexers & Demultiplexers
-- Encoders & Decoders
-- Adders & Subtractors
-- Comparators
-- ALU Design
-
-### Verification
-- Testbench Development
-- Functional Verification
-- Mailboxes
-- Interfaces
-- OOP Concepts in SystemVerilog
-
-### Tools
-- Xilinx Vivado
-- QuestaSim
-- EDA playground
-- Cadence Virtuoso
-- Turbo C
+<table>
+  <tr>
+    <td width="65%">
+      <p>
+        🎓 I am a final-year <b>B.Tech</b> student specializing in <b>Electronics Engineering (VLSI Design & Technology)</b> with a strong interest in <b>Digital Design</b>, <b>RTL Development</b>, and <b>Functional Verification</b>.
+      </p>
+      <p>
+        ⚡ I am passionate about building reliable digital systems and continuously expanding my knowledge in <b>Verilog</b>, <b>SystemVerilog</b>, and industry-standard verification methodologies. My goal is to contribute to the semiconductor industry as a <b>Design Verification Engineer</b>.
+      </p>
+      <ul>
+        <li>🔭 Currently exploring: <b>SystemVerilog & UVM Verification</b></li>
+        <li>📍 Location: <b>Vijayawada, India</b></li>
+        <li>💡 Motto: <i>"Every 0 and 1 tells a story, and every circuit brings technology one step closer to the future."</i></li>
+      </ul>
+    </td>
+    <td width="35%" align="center">
+      <!-- Anime Tech Girl GIF -->
+      <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="240" alt="Anime Coding" style="border-radius: 12px;" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Projects
+### 🎓 Education
 
-- 4-Bit ALU Design
-- 8-Bit ALU Design
-- 32-Bit ALU Design
-- 64-Bit Parameterized Calculator
-
----
-
-## 📚 Certifications
-
-- NPTEL – VLSI Design Flow: RTL to GDS
-- NPTEL – Digital Design with Verilog
-- Youngminds Technology Solutions – VLSI Internship
-- Ethical Edufabrica -Semiconductor and Manufacturing Traning
+* **B.Tech – Electronics Engineering (VLSI Design & Technology)**  
+  🏫 *SRK Institute of Technology*  
+  📊 **CGPA:** `7.98`
 
 ---
 
-## 🌱 Currently Learning
+### 🛠️ Technical Skills
 
-- Advanced SystemVerilog
-- Assertions
-- Functional Coverage
-- UVM Methodology
-- Design Verification Flow
+#### 🔌 Hardware Description & Verification Languages
+![Verilog](https://img.shields.io/badge/Verilog_HDL-2B5B84?style=for-the-badge&logo=probot&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-5C2D91?style=for-the-badge&logo=microchip&logoColor=white)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog_(Basic)-E11D48?style=for-the-badge&logo=semanticweb&logoColor=white)
 
----
-
-## 🎯 Career Objective
-
-To build a successful career in VLSI Design Verification by developing expertise in SystemVerilog, UVM, and modern verification methodologies while contributing to high-quality semiconductor products.
-
----
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neelimasingamsetti/neelimasingamsetti/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/neelimasingamsetti/neelimasingamsetti/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/neelimasingamsetti/neelimasingamsetti/output/github-contribution-grid-snake.svg">
-</picture>
+#### ⚙️ Core VLSI & Design Domains
+![Digital Design](https://img.shields.io/badge/Digital_Logic_Design-0EA5E9?style=for-the-badge&logo=buffer&logoColor=white)
+![RTL Development](https://img.shields.io/badge/RTL_Development-10B981?style=for-the-badge&logo=circuitverse&logoColor=white)
+![Functional Verification](https://img.shields.io/badge/Functional_Verification-F59E0B?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 ---
 
-## 📈 Development Journey
+### 📊 GitHub Stats & Activity
 
-| 📊 Milestone | 🎯 Achievement |
-| :--- | :--- |
-| 💻 **Public Repositories** | **10+** |
-| ⚡ **Hardware & RTL Projects** | **3+** |
-| 🏆 **Certifications** | **4** |
-| 🧩 **Coding & Logic Problems** | **100+** |
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=neelimasingamsetti&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelimasingamsetti&layout=compact&langs_count=6&theme=tokyonight&border_radius=10" />
+</div>
 
-## 📫 Connect With Me
+<br/>
 
-- LinkedIn: www.linkedin.com/in/singamsetti-neelima
-- GitHub: https://github.com/neelimasingamsetti
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=neelimasingamsetti&theme=tokyonight&border_radius=10" alt="GitHub Streak" />
+</div>
 
 ---
-![Profile Views](https://komarev.com/ghpvc/?username=neelimasingamsetti&color=blueviolet&style=for-the-badge)
+
+<!-- Anime Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
+</div>
