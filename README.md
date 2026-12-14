@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:09001F,40:24104F,75:5B21B6,100:00E5FF&text=NEELIMA%20SINGAMSETTI&fontSize=38&fontColor=FFFFFF&animation=fadeIn&stroke=00E5FF&strokeWidth=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:09001F,40:24104F,75:5B21B6,100:00E5FF&text=SINGAMSETTI%20NEELIMA&fontSize=38&fontColor=FFFFFF&animation=fadeIn&stroke=00E5FF&strokeWidth=2" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=650&lines=VLSI+DESIGN+%26+VERIFICATION;ELECTRONICS+ENGINEERING+STUDENT;DIGITAL+DESIGN+%7C+VERILOG+HDL;ASPIRING+DESIGN+VERIFICATION+ENGINEER"/>
 
