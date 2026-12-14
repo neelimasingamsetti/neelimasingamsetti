@@ -29,7 +29,6 @@
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-**Tools**
 
 **Tools**
 
@@ -39,7 +38,6 @@
 <img src="https://img.shields.io/badge/QuestaSim-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/EDA%20Playground-00A6A6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Cadence%20Virtuoso-E31837?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
