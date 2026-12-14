@@ -1,8 +1,11 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:10002B,35:3C096C,70:9D4EDD,100:FF4D9D&text=NEELIMA%20SINGAMSETTI&fontSize=38&fontColor=FFFFFF&animation=fadeIn&stroke=FF4D9D&strokeWidth=2" width="100%"/>
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=400&fit=crop"
+width="100%" height="280" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=700&color=FF79C6&center=true&vCenter=true&width=650&lines=VLSI+DESIGN+%26+VERIFICATION;ELECTRONICS+ENGINEERING+STUDENT;DIGITAL+DESIGN+%7C+VERILOG+HDL;ASPIRING+DESIGN+VERIFICATION+ENGINEER"/>
+# ⚡ NEELIMA SINGAMSETTI
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=700&color=BD5FFF&center=true&vCenter=true&width=650&lines=VLSI+DESIGN+%26+VERIFICATION;ELECTRONICS+ENGINEERING+STUDENT;DIGITAL+DESIGN+%7C+VERILOG+HDL;ASPIRING+DESIGN+VERIFICATION+ENGINEER"/>
 
 </div>
 
