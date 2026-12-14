@@ -33,7 +33,6 @@
 
 <img src="https://img.shields.io/badge/Xilinx%20Vivado-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/QuestaSim-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
