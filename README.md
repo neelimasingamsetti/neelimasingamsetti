@@ -116,3 +116,4 @@ width="100%" height="280" />
     src="https://githubusercontent.com"
   />
 </picture>
+![Snake animation](../output/github-contribution-grid-snake-dark.svg)
